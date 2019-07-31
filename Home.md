@@ -6,5 +6,5 @@ Pixelmon Showdown is a plugin for Pixelmon that mimics Pokemon Showdown for mult
 * Pixelmon
 * TeslaLibs
 
-##Contact
+## Contact
 I am most active on discord, with my own development server [here](https://discord.gg/6h4evBt).
