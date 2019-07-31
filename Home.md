@@ -14,8 +14,8 @@ Some of the features of the plugin are:
 * Highly customizable configuration files
 
 ## Dependencies
-* Pixelmon
-* TeslaLibs
+* Pixelmon - Required
+* TeslaLibs - Required
 
 ## Contact
 I am most active on discord, with my own development server [here](https://discord.gg/6h4evBt).
