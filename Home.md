@@ -1,0 +1,10 @@
+# Pixelmon Showdown
+
+Pixelmon Showdown is a plugin for Pixelmon that mimics Pokemon Showdown for multiplayer Sponge servers. It allows players to open a simple to use interface and queue for different formats to earn Elo points in match-made ladders. Formats are configurable and highly customizable featuring Pokemon clauses, item clauses, move clauses, ability clauses and complex clauses, which allow you to ban the combination of the former (for example, Speed Boost Blaziken).
+
+## Dependencies
+* Pixelmon
+* TeslaLibs
+
+##Contact
+I am most active on discord, with my own development server [here](https://discord.gg/6h4evBt).
