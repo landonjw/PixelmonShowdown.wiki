@@ -1,4 +1,4 @@
-Courtesy of happyzleaf, Showdown has the current placeholders:
+Courtesy of happyzleaf, Pixelmon Showdown has the current placeholders:
 
 `%showdown_<format>_elo%`: Displays players Elo in the given format, or ELO_FLOOR config value if no games played
 
