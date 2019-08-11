@@ -15,7 +15,7 @@ Some of the features of the plugin are:
 
 ## Dependencies
 * Pixelmon - Required
-* TeslaLibs - Required
+* TeslaPowered - Required
 
 ## Contact
 I am most active on discord, with my own development server [here](https://discord.gg/6h4evBt).
